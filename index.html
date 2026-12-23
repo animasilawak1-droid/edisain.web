@@ -1,0 +1,192 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Edisain Creative Studio: desain dan editing video</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{--p:#f7f7f4;--k:#07080c;--b:#1273e6}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:500 16px/1.6 Manrope,system-ui,sans-serif;background:var(--p);color:var(--k);overflow-x:hidden}
+h1,h2,.big{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1}
+h2{font-size:clamp(40px,8vw,88px);margin-bottom:18px}
+#intro{position:fixed;inset:0;z-index:20;background:var(--p);display:grid;place-items:center;font:clamp(48px,14vw,140px) Anton,Impact,sans-serif;animation:buka .7s 1.1s cubic-bezier(.7,0,.2,1) forwards}
+#intro span{animation:naik .7s both}
+@keyframes naik{from{opacity:0;transform:translateY(40px) scale(.8)}}@keyframes buka{to{transform:translateY(-100%);visibility:hidden}}
+nav{position:fixed;z-index:10;top:calc(12px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);display:flex;background:var(--k);border-radius:99px;padding:5px;box-shadow:0 8px 24px #0004;max-width:96vw}
+nav a{position:relative;color:#fff;text-decoration:none;font-size:13px;padding:6px 12px;z-index:1;transition:color .3s}
+nav a.on{color:var(--k)}#pil{position:absolute;top:5px;bottom:5px;background:#fff;border-radius:99px;transition:.35s}
+section{padding:90px 6vw;position:relative}
+.gelap{background:var(--k);color:#fff}
+.hero{height:100vh;height:100svh;min-height:560px;padding:0;overflow:hidden}
+.hero .big{position:absolute;bottom:0;width:100%;text-align:center;font-size:27vw;line-height:.95;letter-spacing:.01em}
+.hero img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:82%;max-width:none;z-index:1;animation:hidup 6s ease-in-out infinite}
+.hero .big.depan{z-index:2;color:transparent;-webkit-text-stroke:2px #fff;clip-path:inset(45% 0 0 0);pointer-events:none}
+@keyframes hidup{50%{translate:0 8px}}
+.slogan{position:absolute;z-index:3;top:90px;left:6vw;max-width:270px;font-size:20px;font-weight:800;line-height:1.35}
+.btn{display:inline-block;margin-top:14px;background:var(--b);color:#fff;border:0;border-radius:99px;padding:11px 22px;font:800 14px Manrope,sans-serif;text-decoration:none;cursor:pointer}
+.dua{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;max-width:1100px;margin:auto}
+.pose{width:100%;max-height:75vh;object-fit:contain;transition:.8s cubic-bezier(.2,.8,.2,1)}
+.js .pose:not(.in){opacity:0;transform:translateX(60px) rotate(3deg)}
+.jasa li{list-style:none;font:clamp(28px,4vw,46px)/1.5 Anton,Impact,sans-serif;border-bottom:1px solid #fff3;transition:.25s}
+.jasa li:hover{color:var(--b);padding-left:14px}
+.tab{display:flex;gap:28px;flex-wrap:wrap;justify-content:center;margin:20px 0}
+.folder{width:150px;height:105px;border:0;background:#2a2d36;border-radius:4px 14px 14px 14px;position:relative;cursor:pointer;color:#fff;font:800 15px Manrope,sans-serif;margin-top:40px}
+.folder:before{content:"";position:absolute;left:0;top:-13px;width:60px;height:14px;background:inherit;border-radius:8px 8px 0 0}
+.folder i{position:absolute;left:22px;right:22px;top:6px;height:60px;background:#fff;border-radius:6px;transition:.35s;z-index:0}
+.folder i+i{background:var(--b)}.folder b{position:absolute;inset:34px 0 0;background:#3a3e4a;border-radius:12px;display:grid;place-items:center;z-index:1}
+.folder.on i,.folder:hover i{transform:translateY(-30px) rotate(-9deg)}.folder.on i+i,.folder:hover i+i{transform:translateY(-38px) rotate(8deg)}.folder.on b{background:var(--b)}
+#rel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px max(6vw,calc(50vw - 150px));margin:0 -6vw;perspective:900px}
+.kartu{flex:0 0 min(70vw,300px);aspect-ratio:4/5;scroll-snap-align:center;border-radius:18px;overflow:hidden;background:linear-gradient(150deg,#dfe3ea,#c5ccd8);display:grid;place-items:center;text-align:center;border:0;cursor:pointer;font:800 15px Manrope,sans-serif;color:var(--k)}
+.kartu img{width:100%;height:100%;object-fit:cover}
+#cara{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px;list-style:none;counter-reset:n}
+#cara li{counter-increment:n;border-top:3px solid var(--k);padding-top:10px}#cara li:before{content:counter(n);font:48px Anton,Impact,sans-serif;display:block}
+dialog{margin:auto;border:0;background:none;max-width:94vw}dialog img{max-width:94vw;max-height:88vh;display:block}dialog::backdrop{background:#000d}
+footer{text-align:center;font:25vw/1 Anton,Impact,sans-serif;color:#fff2;background:var(--k);overflow:hidden}
+@media(max-width:700px){.dua{grid-template-columns:1fr}.slogan{font-size:16px;max-width:210px;top:78px}.hero img{height:68%}.hero .big{bottom:2vh}nav a{font-size:12px;padding:5px 9px}}
+
+/* v3: glass + dekorasi */
+body{background:radial-gradient(60vmax 60vmax at 90% 0,#1273e62e,transparent 70%),radial-gradient(50vmax 50vmax at 0 45%,#5b4bff1f,transparent 70%),var(--p)}
+.gelap{background:radial-gradient(45vmax 45vmax at 85% 10%,#1273e670,transparent 70%),radial-gradient(40vmax 40vmax at 5% 90%,#5b4bff55,transparent 70%),var(--k);overflow:hidden}
+.kaca,nav,.slogan,.jasa li,#cara li,.kartu,.folder b,.chip{-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);border:1px solid #ffffff55;box-shadow:0 10px 34px #0b1b3a22}
+nav{background:#07080cb3}
+.slogan{background:#ffffff66;padding:14px 16px;border-radius:20px}
+.hero .orb{position:absolute;border-radius:50%;background:linear-gradient(140deg,#48a6ff,#4b2fe0);filter:blur(2px);animation:layang 7s ease-in-out infinite}
+.o1{width:62vmin;height:62vmin;left:50%;top:26%;margin-left:-31vmin;opacity:.85}.o2{width:16vmin;height:16vmin;left:6%;top:52%;animation-delay:-2s!important}.o3{width:9vmin;height:9vmin;right:8%;top:17%;animation-delay:-4s!important}
+.chip{position:absolute;z-index:3;padding:9px 15px;border-radius:99px;background:#ffffff4d;font:800 13px Manrope,sans-serif;animation:layang 5s ease-in-out infinite}
+.c1{right:5%;top:40%}.c2{left:5%;top:66%;animation-delay:-1.5s!important}.c3{right:7%;top:72%;animation-delay:-3s!important}
+@keyframes layang{50%{transform:translateY(-16px)}}
+.pita{overflow:hidden;white-space:nowrap;background:var(--b);color:#fff;font:24px/2.4 Anton,Impact,sans-serif;transform:rotate(-2deg) scale(1.03);position:relative;z-index:4}
+.pita div{display:inline-block;animation:jalan 22s linear infinite}@keyframes jalan{to{transform:translateX(-50%)}}
+.jasa ul{display:grid;gap:10px}.jasa li{font-size:clamp(24px,3vw,34px);padding:6px 18px;border-radius:18px;background:#ffffff14;border-color:#ffffff2b}
+#cara li{background:#ffffff80;border-radius:22px;padding:18px}#cara li:before{color:var(--b)}
+.kartu{background:linear-gradient(150deg,#ffffffb3,#a9c8f066)}.folder b{background:#3a3e4acc}.folder.on b{background:#1273e6cc}
+.btn{box-shadow:0 8px 22px #1273e666;transition:transform .25s}.btn:active{transform:scale(.95)}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,#48a6ff,#6a4bff);transform-origin:0 0;transform:scaleX(0);z-index:30}
+.js .muncul{opacity:0;translate:0 34px}.js .muncul{transition:opacity .7s,translate .7s cubic-bezier(.2,.8,.2,1),padding .25s,color .25s}.js .muncul.in{opacity:1;translate:0 0}
+@media(max-width:700px){.chip{font-size:11px;padding:7px 11px}.c1{top:36%}.pita{font-size:19px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-delay:0s!important;transition:none!important}}
+
+/* v4 */
+html,body{overflow-x:clip}
+.jasa li,#cara li,.kartu,.folder b,.slogan,.chip{-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none}
+.slogan{background:#ffffffd9}.chip{background:#ffffffe6}.folder b{background:#3a3e4a}.folder.on b{background:var(--b)}.kartu{background:linear-gradient(150deg,#e6ebf3,#c5d4ee)}nav{background:#07080ce6}
+section.lorong{padding:0}#beranda{height:210vh}#order{height:420vh;overflow:visible}
+.pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.hero{--s:0}.hero>img{scale:calc(1 + var(--s)*.35);transform-origin:50% 25%}
+.slogan{translate:calc(var(--s)*-160%) 0;opacity:calc(1 - var(--s)*2)}
+.c1,.c3{translate:calc(var(--s)*200px) 0}.c2{translate:calc(var(--s)*-200px) 0}
+.o1{scale:calc(1 + var(--s)*1.6)}.hero .big{scale:calc(1 + var(--s)*.5);transform-origin:50% 100%}
+.tirai{position:absolute;inset:0;z-index:5;background:var(--k);color:#fff;display:grid;place-items:center;text-align:center;clip-path:circle(calc(max(0, var(--s) - .4)*220%) at 50% 55%);pointer-events:none}
+.tirai b{font:400 clamp(44px,12vw,120px)/1.1 Anton,Impact,sans-serif;scale:calc(.4 + var(--s)*.6)}
+#order .pin{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:70px 6vw 20px}#order h2{font-size:clamp(36px,7vw,64px);margin:0}
+#order #cara{display:block;position:relative;width:min(100%,380px);height:min(460px,68svh)}
+#order #cara li{position:absolute;inset:0;display:flex;flex-direction:column;text-align:center;background:#12141c;border:1px solid #ffffff1f;border-radius:26px;padding:14px;opacity:0;transform:translateY(60px) scale(.9) rotate(3deg);transition:opacity .45s,transform .6s cubic-bezier(.2,.9,.2,1);visibility:hidden}
+#order #cara li:before{content:none}#order #cara li.on{opacity:1;transform:none;visibility:visible}#order #cara li.lewat{opacity:0;transform:translateY(-60px) scale(.9) rotate(-3deg)}
+.adegan h3{font:400 30px Anton,Impact,sans-serif;margin-top:8px}.adegan p{color:#c8ccda}
+.layar{flex:1;min-height:0;position:relative;border-radius:18px;background:radial-gradient(circle at 50% 30%,#1273e655,#0a0c13 75%);overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;padding:10px}
+.gel{padding:8px 13px;border-radius:16px;font-size:14px;font-weight:800}.kiri{align-self:flex-start;background:#fff;color:var(--k)}.kanan{align-self:flex-end;background:var(--b)}
+.ketik i{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:#fff}
+.on .gel,.on .kertas,.on .kertas u{animation:muncrat .5s cubic-bezier(.2,1.6,.4,1) both}
+.on .a2{animation-delay:.45s!important}.on .a3{animation-delay:.9s!important}.on .a4{animation-delay:1.35s!important}
+.on .ketik i{animation:loncat .8s infinite}.on .ketik i+i{animation-delay:.15s}.on .ketik i+i+i{animation-delay:.3s}
+@keyframes muncrat{from{opacity:0;transform:translateY(22px) scale(.5)}}@keyframes loncat{50%{transform:translateY(-6px)}}
+.kertas{width:62%;height:88%;background:#fff;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:9px}.kertas u{display:block;height:12%;background:#cfd8ea;border-radius:6px;transform-origin:0}.kertas .kotak{flex:1;background:linear-gradient(135deg,#48a6ff,#6a4bff)}.kertas .pendek{width:55%}
+.cap{position:absolute;font:400 34px Anton,Impact,sans-serif;font-style:normal;color:#19c37d;background:#fff;border:4px solid;border-radius:10px;padding:0 14px;rotate:-14deg;opacity:0}
+.on .cap{animation:cap .5s 2s cubic-bezier(.2,1.5,.4,1) forwards}@keyframes cap{from{opacity:0;transform:scale(3)}to{opacity:1;transform:none}}
+.kanvas{position:relative;width:170px;flex:1;min-height:0;background:#fff;border-radius:10px}
+.kanvas u{position:absolute;display:block;border-radius:8px}.t1{inset:8% 8% 68%;background:#07080c}.t2{inset:36% 30% 24% 8%;background:#1273e6}.t3{inset:36% 8% 24% 74%;background:#ffc93c}.t4{inset:82% 22% 8%;background:#ff5c5c}
+.on .kanvas u{animation:rakit .7s cubic-bezier(.2,1.3,.4,1) both}.on .t1{--f:-160px,0}.on .t2{--f:0,160px;animation-delay:.5s!important}.on .t3{--f:160px,0;animation-delay:1s!important}.on .t4{--f:0,90px;animation-delay:1.5s!important}
+@keyframes rakit{from{opacity:0;transform:translate(var(--f)) rotate(25deg)}}
+.kursor{position:absolute;left:10%;top:10%;font-size:28px;color:var(--b);rotate:-135deg;filter:drop-shadow(0 2px 3px #0008)}.on .kursor{animation:kursor 3s ease-in-out infinite}@keyframes kursor{33%{transform:translate(-90px,-70px)}66%{transform:translate(-20px,-120px)}}
+.garis{position:relative;display:flex;gap:4px;width:90%;flex:0 0 26px}.garis u{flex:1;background:#6a4bff;border-radius:5px}.garis u+u{flex:2;background:#1273e6}.garis i{position:absolute;left:0;top:-4px;bottom:-4px;width:3px;background:#fff}.on .garis i{animation:putar 2.5s linear infinite}@keyframes putar{to{transform:translateX(min(300px,70vw))}}
+.berkas{background:#fff;color:var(--k);border-radius:18px;padding:18px 26px;font-size:56px;line-height:1.2}.berkas b{display:block;font:800 14px Manrope,sans-serif}
+.on .berkas{animation:terbang 1.1s cubic-bezier(.2,1.2,.4,1) both}@keyframes terbang{from{transform:translate(-200px,120px) rotate(-40deg) scale(.3);opacity:0}}
+.centang{width:54px;height:54px;border-radius:50%;background:#19c37d;display:grid;place-items:center;font-size:30px;font-weight:800;opacity:0}.on .centang{animation:cap .5s 1.1s forwards}
+.konfeti{position:absolute;left:50%;top:45%;width:10px;height:15px;background:#ffc93c;opacity:0}.konfeti:nth-of-type(3n){background:#48a6ff}.konfeti:nth-of-type(3n+1){background:#ff5c8a}.on .konfeti{animation:pecah 1.2s 1.1s ease-out forwards}@keyframes pecah{0%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(400deg)}}
+.jalur{width:min(100%,380px);height:6px;background:#ffffff26;border-radius:9px;margin-top:16px;overflow:hidden}.jalur i{display:block;height:100%;background:linear-gradient(90deg,#48a6ff,#6a4bff);transform-origin:0;transform:scaleX(0)}
+#kontak{min-height:100svh;background:linear-gradient(165deg,#1273e6,#3a22b8 65%,#12082e);color:#fff;overflow:hidden;padding:90px 6vw 0;display:flex;flex-direction:column;align-items:center;text-align:center}
+.sinar{position:absolute;width:180vmax;height:180vmax;left:50%;top:40%;margin:-90vmax;background:repeating-conic-gradient(#ffffff14 0 8deg,transparent 8deg 20deg);border-radius:50%;animation:spin 60s linear infinite}@keyframes spin{to{rotate:360deg}}
+.ajak{position:relative;z-index:2}.ajak small{display:inline-block;background:#ffffff26;border-radius:99px;padding:6px 14px;font-weight:800}
+.ajak h2{font-size:clamp(46px,12vw,120px);margin:16px 0}.ajak h2 span{display:block}.ajak h2 span+span{color:#ffd84d}.ajak p{max-width:380px;margin:auto}
+.btn.besar{display:block;width:max-content;max-width:100%;margin:24px auto 12px;background:#fff;color:var(--k);font-size:17px;padding:18px 30px;animation:denyut 1.8s infinite}
+@keyframes denyut{0%{box-shadow:0 0 0 0 #fffc}80%,100%{box-shadow:0 0 0 20px #fff0}}
+.tautan{display:inline-block;padding:10px;color:#fff;font-weight:800}
+#kontak .pose{position:relative;z-index:1;width:auto;max-width:100%;height:56vh;margin-top:auto}
+@media(prefers-reduced-motion:reduce){#beranda,#order{height:auto}.pin{position:static;height:auto;min-height:100svh}.tirai,.jalur{display:none}#order #cara{height:auto}#order #cara li{position:static;opacity:1;visibility:visible;transform:none;height:420px;margin-bottom:16px}#order #cara li.lewat{opacity:1;transform:none}.on .cap,.on .centang{opacity:1}}
+
+/* v5: scroll ala beranda di semua bagian, cara order otomatis */
+html{scroll-padding-top:0}
+section.lorong,section#order{padding:0;height:210vh;overflow:visible}
+.lorong .pin{--s:0}
+#jasa,#karya{background-color:transparent}#jasa{background:var(--k)}#karya .pin{background:var(--p)}
+#jasa .pin{background:inherit;display:flex;flex-direction:column;justify-content:center;padding:70px 6vw 0}
+#karya .pin{display:flex;flex-direction:column;padding:66px 6vw 0}
+.lorong .dua{width:100%}
+#karya h2{margin:0;font-size:clamp(34px,8vw,72px)}#karya .tab{margin:4px 0}#karya .folder{margin-top:30px;height:80px;width:130px}#karya .folder i{height:45px}#karya .folder b{top:22px}
+#karya .teks{text-align:center}#karya #rel{--w:min(62vw,260px,29svh);flex:none;padding:14px calc(50vw - var(--w)/2)}#karya .kartu{flex-basis:var(--w)}
+#karya .pin>.pose{flex:1;min-height:0;height:0;max-height:none}
+.lorong .pose{scale:calc(1 + var(--s)*.25);transform-origin:50% 25%;transition:opacity .8s,transform .8s}
+.lorong .teks{translate:calc(var(--s)*-140%) 0;opacity:calc(1 - var(--s)*1.8)}
+#karya #rel{translate:calc(var(--s)*140%) 0;opacity:calc(1 - var(--s)*1.8)}
+#order .isi{width:100%;display:flex;flex-direction:column;align-items:center;scale:calc(1 + var(--s)*.35);opacity:calc(1 - var(--s)*1.5)}
+.biru{background:var(--b)}
+#order #cara li{cursor:pointer}
+#kontak .ajak{scale:calc(.6 + var(--m,1)*.4);opacity:var(--m,1)}
+#kontak>.pose{scale:calc(1.3 - var(--m,1)*.3);transform-origin:50% 100%}
+@media(max-width:700px){#jasa .dua{display:flex;flex-direction:column;align-items:stretch;height:100%;gap:8px}#jasa h2{font-size:36px;margin-bottom:8px}#jasa ul{gap:6px}#jasa li{font-size:21px;line-height:1.45;padding:3px 16px}#jasa .pose{flex:1;min-height:0;height:0;max-height:none}}
+@media(prefers-reduced-motion:reduce){section.lorong,section#order{height:auto}#jasa .dua{height:auto}.lorong .pose{height:auto!important;max-height:60vh!important;flex:none!important}}
+.putar{width:min(94vw,420px);color:#fff}.putar video{width:100%;max-height:68vh;display:block;background:#000;border-radius:14px}
+.kendali{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:13px}.kendali input{flex:1;min-width:0;height:28px;accent-color:#48a6ff}
+.kendali button,.tutup{border:0;border-radius:99px;background:#fff;color:var(--k);font:800 13px Manrope,sans-serif;padding:9px 14px;cursor:pointer}.tutup{display:block;margin:12px auto 0}
+dialog [hidden]{display:none}
+</style></head><body>
+<div id="intro"><span>EDISAIN</span></div>
+<div id="bar"></div><nav><i id="pil"></i><a href="#beranda">Beranda</a><a href="#jasa">Jasa</a><a href="#karya">Karya</a><a href="#order">Order</a><a href="#kontak">Kontak</a></nav>
+<section class="lorong" id="beranda"><div class="hero pin"><p class="slogan">Desain dan editing video yang bikin jualanmu dilirik.<br><a class="btn wa">Order lewat WhatsApp</a></p>
+<i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><span class="chip c1">✦ Poster</span><span class="chip c2">▶ Edit video</span><span class="chip c3">✎ Thumbnail</span><h1 class="big">EDISAIN</h1><img src="img/utama.webp" alt="Karakter Edisain"><div class="big depan" aria-hidden="true">EDISAIN</div><div class="tirai" aria-hidden="true"><b>Dari ide<br>jadi karya.</b></div></div></section>
+<div class="pita" aria-hidden="true"><div>POSTER ✦ BANNER ✦ THUMBNAIL ✦ FEEDS ✦ INFOGRAFIS ✦ EDIT VIDEO ✦ POSTER ✦ BANNER ✦ THUMBNAIL ✦ FEEDS ✦ INFOGRAFIS ✦ EDIT VIDEO ✦ </div><div>POSTER ✦ BANNER ✦ THUMBNAIL ✦ FEEDS ✦ INFOGRAFIS ✦ EDIT VIDEO ✦ POSTER ✦ BANNER ✦ THUMBNAIL ✦ FEEDS ✦ INFOGRAFIS ✦ EDIT VIDEO ✦ </div></div><section class="lorong gelap" id="jasa"><div class="pin"><div class="dua"><div class="jasa teks"><h2>Yang kami kerjakan</h2><ul><li>Poster</li><li>Banner dan spanduk</li><li>Thumbnail</li><li>Feeds joki game</li><li>Infografis dan story</li><li>Editing video</li></ul></div><img class="pose" src="img/tablet.webp" alt="Karakter memegang tablet"></div><div class="tirai biru" aria-hidden="true"><b>Lihat<br>hasilnya.</b></div></div></section>
+<section class="lorong" id="karya"><div class="pin"><div class="teks"><h2>Karya kami</h2><p>Pilih folder, lalu geser dan ketuk karyanya.</p><div class="tab"><button class="folder on" data-t="desain"><i></i><i></i><b>Desain</b></button><button class="folder" data-t="video"><i></i><i></i><b>Video</b></button></div></div><div id="rel"></div><img class="pose" src="img/kamera.webp" alt="Karakter memegang kamera"><div class="tirai " aria-hidden="true"><b>Gampang<br>ordernya.</b></div></div></section>
+<section class="lorong gelap" id="order"><div class="pin"><div class="isi"><h2>Cara order</h2><ol id="cara"><li class="adegan"><div class="layar" aria-hidden="true"><span class="gel kiri a1">Kak, mau bikin poster promo</span><span class="gel kanan a2">Siap! Buat jualan apa?</span><span class="gel kiri a3">Kedai kopi ☕</span><span class="gel kanan a4 ketik"><i></i><i></i><i></i></span></div><h3>1. Chat dulu</h3><p>Ceritakan kebutuhanmu lewat WhatsApp.</p></li><li class="adegan"><div class="layar" aria-hidden="true"><div class="kertas a1"><u class="a2"></u><u class="a3 kotak"></u><u class="a4"></u><u class="a4 pendek"></u></div><em class="cap">DISETUJUI ✓</em></div><h3>2. Konsep</h3><p>Kami susun konsep, kamu setujui.</p></li><li class="adegan"><div class="layar" aria-hidden="true"><div class="kanvas"><u class="t1"></u><u class="t2"></u><u class="t3"></u><u class="t4"></u><span class="kursor">➤</span></div><div class="garis"><u></u><u></u><u></u><i></i></div></div><h3>3. Dikerjakan</h3><p>Desain atau video kami garap.</p></li><li class="adegan"><div class="layar" aria-hidden="true"><div class="berkas">🖼️<b>desain-final</b></div><span class="centang">✓</span><i class="konfeti" style="--x:-120px;--y:-90px"></i><i class="konfeti" style="--x:-70px;--y:-120px"></i><i class="konfeti" style="--x:10px;--y:-130px"></i><i class="konfeti" style="--x:80px;--y:-110px"></i><i class="konfeti" style="--x:125px;--y:-60px"></i><i class="konfeti" style="--x:-130px;--y:10px"></i><i class="konfeti" style="--x:130px;--y:30px"></i><i class="konfeti" style="--x:-90px;--y:90px"></i><i class="konfeti" style="--x:95px;--y:95px"></i><i class="konfeti" style="--x:0px;--y:120px"></i></div><h3>4. Cek dan kirim</h3><p>Kamu cek, revisi, lalu file dikirim.</p></li></ol><div class="jalur"><i></i></div></div><div class="tirai biru" aria-hidden="true"><b>Giliran<br>idemu.</b></div></div></section>
+<section id="kontak"><div class="sinar" aria-hidden="true"></div><div class="ajak"><small>Yuk, mulai dari chat</small><h2><span>Punya ide?</span><span>Kita wujudkan.</span></h2><p>Kirim satu chat, ceritakan yang kamu mau. Sisanya kita bahas bareng.</p><a class="btn wa besar">Chat WhatsApp sekarang →</a><a class="tautan" id="tt">Lihat TikTok @edisain1</a></div><img class="pose" src="img/sapa.webp" alt="Karakter menyapa" loading="lazy"></section>
+<footer>EDISAIN</footer><dialog><img alt="Karya diperbesar"><div class="putar" hidden><video playsinline preload="metadata"></video><div class="kendali"><button id="main">Jeda</button><input id="garis" type="range" min="0" max="1000" value="0" aria-label="Durasi video"><span id="waktu">0:00</span><button id="suara">Suara aktif</button></div></div><button class="tutup">Tutup</button></dialog>
+<script>
+// ===== ISI DI SINI =====
+const WA="6285785768042", PESAN="Halo Edisain, aku mau order desain / edit video. Bisa dibantu?", TIKTOK="https://www.tiktok.com/@edisain1";
+// Desain: karya/1.jpg, 2.jpg, dst. Video: karya/v1.mp4, v2.mp4, dst (link TikTok/YouTube boleh di karya/video.txt)
+const KARYA={desain:[],video:[]};
+// =======================
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+document.documentElement.classList.add('js');
+$$('.wa').forEach(a=>a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(PESAN));$('#tt').href=TIKTOK;
+function isi(t){const r=$('#rel');r.innerHTML='';const d=KARYA[t];
+(d.length?d:[0,0,0]).forEach((x,n)=>{const e=document.createElement('button');e.className='kartu';
+if(!x)e.textContent=t=='video'?'Video segera hadir':'Desain segera hadir';
+else if(t=='video'){e.textContent='Putar video '+(n+1);e.onclick=()=>x.endsWith('.mp4')?buka(x,1):open(x)}
+else{e.innerHTML='<img loading="lazy" alt="Karya '+(n+1)+'">';e.firstChild.src=x;e.onclick=()=>buka(x)}
+r.append(e)});r.scrollLeft=0;lengkung()}
+function lengkung(){const m=innerWidth/2;$$('.kartu').forEach(k=>{const b=k.getBoundingClientRect(),d=Math.max(-1,Math.min(1,(b.left+b.width/2-m)/m));k.style.transform=`rotateY(${-d*28}deg) scale(${1-Math.abs(d)*.08})`})}
+$('#rel').onscroll=lengkung;
+$$('.folder').forEach(f=>f.onclick=()=>{$$('.folder').forEach(x=>x.classList.toggle('on',x==f));isi(f.dataset.t)});
+const io=new IntersectionObserver(e=>e.forEach(x=>x.target.classList.toggle('in',x.isIntersecting)),{threshold:.15});$$('.pose').forEach(p=>io.observe(p));
+function menu(){let c='beranda';$$('section').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight/2)c=s.id});$$('nav a').forEach(a=>{const on=a.hash=='#'+c;a.classList.toggle('on',on);if(on){$('#pil').style.left=a.offsetLeft+'px';$('#pil').style.width=a.offsetWidth+'px'}})}
+addEventListener('scroll',menu);addEventListener('resize',()=>{menu();lengkung()});document.fonts.ready.then(menu);isi('desain');menu();
+const segar=t=>{if($('.folder.on').dataset.t==t)isi(t)};
+(async()=>{for(let n=1;n<=30;n++){const src=await new Promise(ok=>{const g=new Image();g.onload=()=>ok(g.src);g.onerror=()=>ok();g.src='karya/'+n+'.jpg'});if(!src)break;KARYA.desain.push(src)}segar('desain')})();
+(async()=>{const d=[];for(let n=1;n<=30;n++){const u='karya/v'+n+'.mp4',r=await fetch(u,{method:'HEAD'}).catch(()=>0);if(!r||!r.ok||!(r.headers.get('content-type')||'').startsWith('video'))break;d.push(u)}
+const t=await fetch('karya/video.txt').then(r=>r.ok?r.text():'').catch(()=>'');KARYA.video=d.concat(t.split('\n').map(s=>s.trim()).filter(s=>s.startsWith('https://')));segar('video')})();
+const V=$('.putar video'),G=$('#garis'),dlg=$('dialog'),jamv=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+function buka(x,video){$('dialog img').hidden=!!video;$('.putar').hidden=!video;dlg.showModal();if(video){V.src=x;V.muted=false;G.value=0;V.play().catch(()=>{})}else $('dialog img').src=x}
+$('.tutup').onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target==dlg||e.target.tagName=='IMG')dlg.close()};dlg.onclose=()=>V.pause();
+$('#main').onclick=V.onclick=()=>V.paused?V.play():V.pause();V.onplay=()=>$('#main').textContent='Jeda';V.onpause=()=>$('#main').textContent='Putar';
+$('#suara').onclick=()=>V.muted=!V.muted;V.onvolumechange=()=>$('#suara').textContent=V.muted?'Suara mati':'Suara aktif';
+V.ontimeupdate=V.onloadedmetadata=()=>{const d=V.duration||0;G.value=d?V.currentTime/d*1000:0;$('#waktu').textContent=jamv(V.currentTime)+' / '+jamv(d)};
+G.oninput=()=>{if(V.duration)V.currentTime=G.value/1000*V.duration};
+$$('.jasa li,#cara li,h2,.folder').forEach((e,i)=>{e.classList.add('muncul');e.style.transitionDelay=(i%6)*60+'ms';new IntersectionObserver(([x],o)=>{if(x.isIntersecting){e.classList.add('in');o.disconnect();setTimeout(()=>e.style.transitionDelay='',1200)}}).observe(e)});
+addEventListener('scroll',()=>$('#bar').style.transform=`scaleX(${scrollY/(document.documentElement.scrollHeight-innerHeight)})`,{passive:true});
+const maju=e=>Math.max(0,Math.min(1,-e.getBoundingClientRect().top/(e.offsetHeight-innerHeight||1)));
+let tunggu;function gulir(){tunggu=0;$$('.lorong').forEach(s=>s.querySelector('.pin').style.setProperty('--s',maju(s)));
+$('#kontak').style.setProperty('--m',Math.max(0,Math.min(1,1-$('#kontak').getBoundingClientRect().top/innerHeight)))}
+addEventListener('scroll',()=>tunggu||(tunggu=requestAnimationFrame(gulir)),{passive:true});addEventListener('resize',gulir);gulir();
+// Cara order jalan sendiri selama terlihat
+let langkah=0,jam;function tampil(i){langkah=i;$$('.adegan').forEach((e,n)=>{e.classList.toggle('on',n==i);e.classList.toggle('lewat',n<i)});$('.jalur i').style.transform=`scaleX(${(i+1)/4})`}
+function main(i){clearInterval(jam);tampil(i);jam=setInterval(()=>tampil((langkah+1)%4),3200)}
+$('#cara').onclick=()=>main((langkah+1)%4);
+new IntersectionObserver(([x])=>{if(x.isIntersecting)main(0);else{clearInterval(jam);tampil(-1)}},{threshold:.5}).observe($('#order .pin'));
+</script></body></html>
