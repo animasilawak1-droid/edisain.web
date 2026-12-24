@@ -17,7 +17,7 @@ section{padding:90px 6vw;position:relative}
 .hero{height:100vh;height:100svh;min-height:560px;padding:0;overflow:hidden}
 .hero .big{position:absolute;bottom:0;width:100%;text-align:center;font-size:27vw;line-height:.95;letter-spacing:.01em}
 .hero img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:82%;max-width:none;z-index:1;animation:hidup 6s ease-in-out infinite}
-.hero .big.depan{z-index:2;color:transparent;-webkit-text-stroke:2px #fff;clip-path:inset(45% 0 0 0);pointer-events:none}
+.hero h1.big{z-index:2;color:var(--k);-webkit-text-stroke:6px #fff;paint-order:stroke fill;pointer-events:none}
 @keyframes hidup{50%{translate:0 8px}}
 .slogan{position:absolute;z-index:3;top:90px;left:6vw;max-width:270px;font-size:20px;font-weight:800;line-height:1.35}
 .btn{display:inline-block;margin-top:14px;background:var(--b);color:#fff;border:0;border-radius:99px;padding:11px 22px;font:800 14px Manrope,sans-serif;text-decoration:none;cursor:pointer}
@@ -139,14 +139,21 @@ dialog [hidden]{display:none}
 #tentang .pin{display:grid;place-items:center;text-align:center;padding:70px 8vw 20px}
 #tentang .teks{max-width:560px;scale:calc(1 + var(--s)*.3)}#tentang img{filter:brightness(0);width:min(40vw,170px);max-height:26svh;object-fit:contain;margin-bottom:16px}#tentang p{font-size:18px}
 @media(max-width:700px){nav a{font-size:11px;padding:5px 7px}}
+.kartu{position:relative;padding:0}.kartu.vid{background:#10131c;color:#fff}.kartu.vid img{position:absolute;inset:0;object-fit:contain}
+.kartu img[hidden]{display:none}
+.main-ikon{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px;border-radius:50%;background:#1273e6;box-shadow:0 6px 20px #0006;border:2px solid #fff}
+.main-ikon:after{content:"";position:absolute;left:23px;top:17px;border:12px solid transparent;border-left:19px solid #fff;border-right:0}
+.kartu small{position:absolute;left:10px;bottom:10px;background:#07080ccc;color:#fff;border-radius:99px;padding:4px 10px;font-size:12px}
+.navrel{display:flex;justify-content:center;gap:14px;translate:0 0;opacity:calc(1 - var(--s)*1.8)}
+.panah{width:40px;height:40px;border-radius:50%;border:0;background:var(--k);color:#fff;font:800 24px/1 Manrope,sans-serif;cursor:pointer}.panah[hidden]{visibility:hidden;display:block}
 </style></head><body>
 <div id="intro"><span>EDISAIN</span></div>
 <div id="bar"></div><nav><i id="pil"></i><a href="#beranda">Beranda</a><a href="#tentang">Tentang</a><a href="#jasa">Jasa</a><a href="#karya">Karya</a><a href="#order">Order</a><a href="#kontak">Kontak</a></nav>
 <section class="lorong" id="beranda"><div class="hero pin"><p class="slogan">Desain dan editing video yang bikin jualanmu dilirik.<br><a class="btn wa">Order lewat WhatsApp</a></p>
-<i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><span class="chip c1">✦ Poster</span><span class="chip c2">▶ Edit video</span><span class="chip c3">✎ Thumbnail</span><h1 class="big">EDISAIN</h1><img src="img/utama.webp" alt="Karakter Edisain"><div class="big depan" aria-hidden="true">EDISAIN</div><div class="tirai" aria-hidden="true"><b>Dari ide<br>jadi karya.</b></div></div></section>
+<i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><span class="chip c1">✦ Poster</span><span class="chip c2">▶ Edit video</span><span class="chip c3">✎ Thumbnail</span><h1 class="big">EDISAIN</h1><img src="img/utama.webp" alt="Karakter Edisain"><div class="tirai" aria-hidden="true"><b>Dari ide<br>jadi karya.</b></div></div></section>
 <div class="pita" aria-hidden="true"><div>POSTER ✦ BANNER ✦ THUMBNAIL ✦ FEEDS ✦ INFOGRAFIS ✦ EDIT VIDEO ✦ POSTER ✦ BANNER ✦ THUMBNAIL ✦ FEEDS ✦ INFOGRAFIS ✦ EDIT VIDEO ✦ </div><div>POSTER ✦ BANNER ✦ THUMBNAIL ✦ FEEDS ✦ INFOGRAFIS ✦ EDIT VIDEO ✦ POSTER ✦ BANNER ✦ THUMBNAIL ✦ FEEDS ✦ INFOGRAFIS ✦ EDIT VIDEO ✦ </div></div><section class="lorong" id="tentang"><div class="pin"><div class="teks"><img src="img/logo.png" alt="Logo Edisain"><h2>Tentang Edisain</h2><p>Edisain adalah studio kreatif untuk desain dan editing video. Kami bantu jualan dan kontenmu tampil lebih menarik, mulai dari obrolan santai, susun konsep, sampai file siap pakai.</p></div><div class="tirai biru" aria-hidden="true"><b>Ini yang<br>kami bisa.</b></div></div></section>
 <section class="lorong gelap" id="jasa"><div class="pin"><div class="dua"><div class="jasa teks"><h2>Yang kami kerjakan</h2><ul><li>Poster</li><li>Banner dan spanduk</li><li>Thumbnail</li><li>Feeds joki game</li><li>Infografis dan story</li><li>Editing video</li></ul></div><img class="pose" src="img/tablet.webp" alt="Karakter memegang tablet"></div><div class="tirai biru" aria-hidden="true"><b>Lihat<br>hasilnya.</b></div></div></section>
-<section class="lorong" id="karya"><div class="pin"><div class="teks"><h2>Karya kami</h2><p>Pilih folder, lalu geser dan ketuk karyanya.</p><div class="tab"><button class="folder on" data-t="desain"><i></i><i></i><b>Desain</b></button><button class="folder" data-t="video"><i></i><i></i><b>Video</b></button></div></div><div id="rel"></div><img class="pose" src="img/kamera.webp" alt="Karakter memegang kamera"><div class="tirai " aria-hidden="true"><b>Gampang<br>ordernya.</b></div></div></section>
+<section class="lorong" id="karya"><div class="pin"><div class="teks"><h2>Karya kami</h2><p>Pilih folder, lalu geser dan ketuk karyanya.</p><div class="tab"><button class="folder on" data-t="desain"><i></i><i></i><b>Desain</b></button><button class="folder" data-t="video"><i></i><i></i><b>Video</b></button></div></div><div id="rel"></div><div class="navrel"><button class="panah" id="kiri" aria-label="Karya sebelumnya">‹</button><button class="panah" id="kanan" aria-label="Karya berikutnya">›</button></div><img class="pose" src="img/kamera.webp" alt="Karakter memegang kamera"><div class="tirai " aria-hidden="true"><b>Gampang<br>ordernya.</b></div></div></section>
 <section class="lorong gelap" id="order"><div class="pin"><div class="isi"><h2>Cara order</h2><ol id="cara"><li class="adegan"><div class="layar" aria-hidden="true"><span class="gel kiri a1">Kak, mau bikin poster promo</span><span class="gel kanan a2">Siap! Buat jualan apa?</span><span class="gel kiri a3">Kedai kopi ☕</span><span class="gel kanan a4 ketik"><i></i><i></i><i></i></span></div><h3>1. Chat dulu</h3><p>Ceritakan kebutuhanmu lewat WhatsApp.</p></li><li class="adegan"><div class="layar" aria-hidden="true"><div class="kertas a1"><u class="a2"></u><u class="a3 kotak"></u><u class="a4"></u><u class="a4 pendek"></u></div><em class="cap">DISETUJUI ✓</em></div><h3>2. Konsep</h3><p>Kami susun konsep, kamu setujui.</p></li><li class="adegan"><div class="layar" aria-hidden="true"><div class="kanvas"><u class="t1"></u><u class="t2"></u><u class="t3"></u><u class="t4"></u><span class="kursor">➤</span></div><div class="garis"><u></u><u></u><u></u><i></i></div></div><h3>3. Dikerjakan</h3><p>Desain atau video kami garap.</p></li><li class="adegan"><div class="layar" aria-hidden="true"><div class="berkas">🖼️<b>desain-final</b></div><span class="centang">✓</span><i class="konfeti" style="--x:-120px;--y:-90px"></i><i class="konfeti" style="--x:-70px;--y:-120px"></i><i class="konfeti" style="--x:10px;--y:-130px"></i><i class="konfeti" style="--x:80px;--y:-110px"></i><i class="konfeti" style="--x:125px;--y:-60px"></i><i class="konfeti" style="--x:-130px;--y:10px"></i><i class="konfeti" style="--x:130px;--y:30px"></i><i class="konfeti" style="--x:-90px;--y:90px"></i><i class="konfeti" style="--x:95px;--y:95px"></i><i class="konfeti" style="--x:0px;--y:120px"></i></div><h3>4. Cek dan kirim</h3><p>Kamu cek, revisi, lalu file dikirim.</p></li></ol><div class="jalur"><i></i></div></div><div class="tirai biru" aria-hidden="true"><b>Giliran<br>idemu.</b></div></div></section>
 <section id="kontak"><div class="sinar" aria-hidden="true"></div><div class="ajak"><small>Yuk, mulai dari chat</small><h2><span>Punya ide?</span><span>Kita wujudkan.</span></h2><p>Kirim satu chat, ceritakan yang kamu mau. Sisanya kita bahas bareng.</p><a class="btn wa besar">Chat WhatsApp sekarang →</a><a class="tautan" id="tt">Lihat TikTok @edisain1</a></div><img class="pose" src="img/sapa.webp" alt="Karakter menyapa" loading="lazy"></section>
 <footer>EDISAIN</footer><dialog><img alt="Karya diperbesar"><div class="putar" hidden><video playsinline preload="metadata"></video><div class="kendali"><button id="main">Jeda</button><input id="garis" type="range" min="0" max="1000" value="0" aria-label="Durasi video"><span id="waktu">0:00</span><button id="suara">Suara aktif</button></div></div><button class="tutup">Tutup</button></dialog>
@@ -159,18 +166,41 @@ const KARYA={desain:[],video:[]};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 document.documentElement.classList.add('js');
 $$('.wa').forEach(a=>a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(PESAN));$('#tt').href=TIKTOK;
-function isi(t){const r=$('#rel');r.innerHTML='';const d=KARYA[t];
-(d.length?d:[0,0,0]).forEach((x,n)=>{const e=document.createElement('button');e.className='kartu';
+// ===== Carousel: autoplay + infinite loop =====
+let jml=0,dasar=0,henti=0,diam;const R=$('#rel'),THUMB={};
+function isi(t){R.innerHTML='';const d=KARYA[t].length?KARYA[t]:[0,0,0];jml=d.length;
+let c=jml>1?Math.max(3,Math.ceil(9/jml)):1;if(c>1&&c%2==0)c++;dasar=Math.floor(c/2)*jml;
+for(let s=0;s<c;s++)d.forEach((x,n)=>{const e=document.createElement('button');e.className='kartu';
 if(!x)e.textContent=t=='video'?'Video segera hadir':'Desain segera hadir';
-else if(t=='video'){e.textContent='Putar video '+(n+1);e.onclick=()=>x.endsWith('.mp4')?buka(x,1):open(x)}
-else{e.innerHTML='<img loading="lazy" alt="Karya '+(n+1)+'">';e.firstChild.src=x;e.onclick=()=>buka(x)}
-r.append(e)});r.scrollLeft=0;lengkung()}
+else if(t=='video'){e.classList.add('vid');e.dataset.src=x;e.setAttribute('aria-label','Putar video '+(n+1));e.innerHTML='<img alt="" hidden><span class="main-ikon"></span><small>Video '+(n+1)+'</small>';pasang(e,x);e.onclick=()=>x.endsWith('.mp4')?buka(x,1):open(x)}
+else{e.innerHTML='<img alt="Karya '+(n+1)+'">';e.firstChild.src=x;e.onclick=()=>buka(x)}
+R.append(e)});
+ke(dasar,'instant');lengkung();$$('.panah').forEach(p=>p.hidden=jml<2)}
+const kartu=()=>R.children,pos=i=>kartu()[i].offsetLeft-kartu()[0].offsetLeft,ke=(i,b='smooth')=>R.scrollTo({left:pos(i),behavior:b});
+function kini(){let j=0;for(let i=1;i<kartu().length;i++)if(Math.abs(pos(i)-R.scrollLeft)<Math.abs(pos(j)-R.scrollLeft))j=i;return j}
+// pindah diam-diam ke salinan tengah supaya putarannya tak berujung
+function rapikan(){if(jml<2)return;const i=kini();if(i<dasar||i>=dasar+jml){ke(dasar+i%jml,'instant');lengkung()}}
+const tahan=()=>henti=Date.now()+5000;
+function geser(a){rapikan();ke(Math.max(0,Math.min(kartu().length-1,kini()+a)))}
+$('#kiri').onclick=()=>{tahan();geser(-1)};$('#kanan').onclick=()=>{tahan();geser(1)};
+['pointerdown','touchstart','touchmove','wheel','focusin'].forEach(n=>R.addEventListener(n,tahan,{passive:true}));
+let sentuh=0,tampak=0;R.addEventListener('touchstart',()=>sentuh=1,{passive:true});['touchend','touchcancel'].forEach(n=>R.addEventListener(n,()=>{sentuh=0;tahan()},{passive:true}));
+new IntersectionObserver(([x])=>tampak=x.isIntersecting,{threshold:.6}).observe(R);
+setInterval(()=>{const diatas=matchMedia('(hover:hover)').matches&&R.matches(':hover');
+if(jml>1&&tampak&&!sentuh&&!diatas&&!document.hidden&&!$('dialog').open&&Date.now()>henti&&!matchMedia('(prefers-reduced-motion:reduce)').matches)geser(1)},3500);
+// thumbnail: poster karya/v1.jpg bila ada, kalau tidak ambil frame asli dari video
+function ambil(u){return THUMB[u]||=new Promise(ok=>{if(!u.endsWith('.mp4'))return ok();const g=new Image();g.onload=()=>ok(g.src);g.onerror=()=>{
+const v=document.createElement('video');let w=setTimeout(()=>beres(),15000);const beres=s=>{clearTimeout(w);v.removeAttribute('src');v.load();ok(s)};
+v.muted=true;v.playsInline=true;v.preload='auto';v.onloadeddata=()=>v.currentTime=Math.min(1,v.duration/3||0);
+v.onseeked=()=>{const c=document.createElement('canvas');c.width=480;c.height=480*v.videoHeight/v.videoWidth;c.getContext('2d').drawImage(v,0,0,c.width,c.height);beres(c.toDataURL('image/jpeg',.8))};
+v.onerror=()=>beres();v.src=u};g.src=u.replace(/mp4$/,'jpg')})}
+function pasang(e,u){ambil(u).then(s=>{if(s){const i=e.querySelector('img');i.src=s;i.hidden=false}})}
 function lengkung(){const m=innerWidth/2;$$('.kartu').forEach(k=>{const b=k.getBoundingClientRect(),d=Math.max(-1,Math.min(1,(b.left+b.width/2-m)/m));k.style.transform=`rotateY(${-d*28}deg) scale(${1-Math.abs(d)*.08})`})}
-$('#rel').onscroll=lengkung;
+R.onscroll=()=>{lengkung();clearTimeout(diam);diam=setTimeout(rapikan,160)};
 $$('.folder').forEach(f=>f.onclick=()=>{$$('.folder').forEach(x=>x.classList.toggle('on',x==f));isi(f.dataset.t)});
 const io=new IntersectionObserver(e=>e.forEach(x=>x.target.classList.toggle('in',x.isIntersecting)),{threshold:.15});$$('.pose').forEach(p=>io.observe(p));
 function menu(){let c='beranda';$$('section').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight/2)c=s.id});$$('nav a').forEach(a=>{const on=a.hash=='#'+c;a.classList.toggle('on',on);if(on){$('#pil').style.left=a.offsetLeft+'px';$('#pil').style.width=a.offsetWidth+'px'}})}
-addEventListener('scroll',menu);addEventListener('resize',()=>{menu();lengkung()});document.fonts.ready.then(menu);isi('desain');menu();
+addEventListener('scroll',menu);addEventListener('resize',()=>{menu();if(R.children.length)ke(kini(),'instant');lengkung()});document.fonts.ready.then(menu);isi('desain');menu();
 const segar=t=>{if($('.folder.on').dataset.t==t)isi(t)};
 (async()=>{for(let n=1;n<=30;n++){const src=await new Promise(ok=>{const g=new Image();g.onload=()=>ok(g.src);g.onerror=()=>ok();g.src='karya/'+n+'.jpg'});if(!src)break;KARYA.desain.push(src)}segar('desain')})();
 (async()=>{const d=[];for(let n=1;n<=30;n++){const u='karya/v'+n+'.mp4',r=await fetch(u,{method:'HEAD'}).catch(()=>0);if(!r||!r.ok||!(r.headers.get('content-type')||'').startsWith('video'))break;d.push(u)}
