@@ -146,17 +146,47 @@ dialog [hidden]{display:none}
 .kartu small{position:absolute;left:10px;bottom:10px;background:#07080ccc;color:#fff;border-radius:99px;padding:4px 10px;font-size:12px}
 .navrel{display:flex;justify-content:center;gap:14px;translate:0 0;opacity:calc(1 - var(--s)*1.8)}
 .panah{width:40px;height:40px;border-radius:50%;border:0;background:var(--k);color:#fff;font:800 24px/1 Manrope,sans-serif;cursor:pointer}.panah[hidden]{visibility:hidden;display:block}
+
+/* Skill Claude */
+#skill{scroll-margin-top:0;padding:90px 5vw 60px;text-align:center}
+#skill h2{font-size:clamp(36px,8vw,72px)}
+.rak{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:640px;margin:22px auto 0}
+.skl{display:flex;flex-direction:column;gap:6px;text-align:left;background:var(--k);color:#fff;border:0;border-radius:18px;padding:16px 14px;font:500 13px/1.45 Manrope,sans-serif;cursor:pointer}
+.skl b{font:400 22px/1.1 Anton,Impact,sans-serif;overflow-wrap:anywhere}
+.skl strong{margin-top:auto;padding-top:6px;font-size:16px;color:#48a6ff}
+.skl u{text-decoration:none;font-size:12px;font-weight:800;opacity:.7}
+#lembar{margin:auto auto 0;width:100%;max-width:520px;max-height:86svh;border:0;border-radius:22px 22px 0 0;padding:22px 20px calc(20px + env(safe-area-inset-bottom));background:var(--p);color:var(--k);overflow:auto}
+#lembar::backdrop{background:#000a}
+#lembar h3{font:400 32px/1.1 Anton,Impact,sans-serif}
+#lembar ul{margin:10px 0 10px 18px}#lembar em{display:block;font-style:normal;font-size:13px;opacity:.7}
+#lembar .harga{font-weight:800;font-size:20px;margin-top:10px}
+#lembar .btn{display:block;text-align:center}
+#lembar form button{width:100%;margin-top:8px;background:none;border:0;font:800 14px Manrope,sans-serif;padding:8px;cursor:pointer}
+nav{width:max-content;max-width:calc(100vw - 16px);overflow-x:auto;scrollbar-width:none}
+@media(max-width:700px){nav a{font-size:min(11px,2.8vw);padding:6px min(5px,1.2vw);white-space:nowrap}}
+.skl img,#lg{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}#lg{margin-bottom:12px;max-height:32svh;object-fit:contain}.skl img[hidden],#lg[hidden]{display:none}
+.skl{padding:0 0 14px;gap:6px;overflow:hidden;box-shadow:0 10px 26px #0003}.skl>*{margin-left:12px;margin-right:12px}
+.skl img{margin:0 0 6px;width:100%;border-radius:0;display:block}.skl b{font-size:21px;margin-top:auto}.skl span{min-height:2.9em}
+#lg{display:block;width:auto;margin:0 auto 14px;max-width:100%}
+#tentang .pin{overflow:hidden;background:radial-gradient(circle at 10% 18%,#1273e655,transparent 42%),radial-gradient(circle at 92% 78%,#7b2ff74d,transparent 45%),radial-gradient(#07080c22 1.5px,transparent 1.6px) 0 0/22px 22px,var(--p)}
+#tentang .teks{position:relative;z-index:1;background:#ffffffd9;border-radius:28px;padding:30px 22px;box-shadow:0 20px 50px #1273e633;border:1px solid #fff}
+#tentang img{filter:none;background:linear-gradient(145deg,#1273e6,#07080c);padding:18px;border-radius:30px;width:132px;height:132px;box-shadow:0 14px 30px #1273e666}
+#tentang h2{background:linear-gradient(90deg,#07080c,#1273e6);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:clamp(36px,10vw,72px)}
+#tentang p{font-size:16px}
+.cip{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}.cip i{font:800 13px Manrope,sans-serif;background:var(--k);color:#fff;border-radius:99px;padding:7px 14px}.cip i:nth-child(2){background:var(--b)}
 </style></head><body>
 <div id="intro"><span>EDISAIN</span></div>
-<div id="bar"></div><nav><i id="pil"></i><a href="#beranda">Beranda</a><a href="#tentang">Tentang</a><a href="#jasa">Jasa</a><a href="#karya">Karya</a><a href="#order">Order</a><a href="#kontak">Kontak</a></nav>
+<div id="bar"></div><nav><i id="pil"></i><a href="#beranda">Beranda</a><a href="#tentang">Tentang</a><a href="#jasa">Jasa</a><a href="#karya">Karya</a><a href="#order">Order</a><a href="#kontak">Kontak</a><a href="#skill">Skill</a></nav>
 <section class="lorong" id="beranda"><div class="hero pin"><p class="slogan">Desain dan editing video yang bikin jualanmu dilirik.<br><a class="btn wa">Order lewat WhatsApp</a></p>
 <i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><span class="chip c1">✦ Poster</span><span class="chip c2">▶ Edit video</span><span class="chip c3">✎ Thumbnail</span><h1 class="big">EDISAIN</h1><img src="img/utama.webp" alt="Karakter Edisain"><div class="tirai" aria-hidden="true"><b>Dari ide<br>jadi karya.</b></div></div></section>
-<div class="pita" aria-hidden="true"><div>POSTER ✦ BANNER ✦ THUMBNAIL ✦ FEEDS ✦ INFOGRAFIS ✦ EDIT VIDEO ✦ POSTER ✦ BANNER ✦ THUMBNAIL ✦ FEEDS ✦ INFOGRAFIS ✦ EDIT VIDEO ✦ </div><div>POSTER ✦ BANNER ✦ THUMBNAIL ✦ FEEDS ✦ INFOGRAFIS ✦ EDIT VIDEO ✦ POSTER ✦ BANNER ✦ THUMBNAIL ✦ FEEDS ✦ INFOGRAFIS ✦ EDIT VIDEO ✦ </div></div><section class="lorong" id="tentang"><div class="pin"><div class="teks"><img src="img/logo.png" alt="Logo Edisain"><h2>Tentang Edisain</h2><p>Edisain adalah studio kreatif untuk desain dan editing video. Kami bantu jualan dan kontenmu tampil lebih menarik, mulai dari obrolan santai, susun konsep, sampai file siap pakai.</p></div><div class="tirai biru" aria-hidden="true"><b>Ini yang<br>kami bisa.</b></div></div></section>
+<div class="pita" aria-hidden="true"><div>POSTER ✦ BANNER ✦ THUMBNAIL ✦ FEEDS ✦ INFOGRAFIS ✦ EDIT VIDEO ✦ POSTER ✦ BANNER ✦ THUMBNAIL ✦ FEEDS ✦ INFOGRAFIS ✦ EDIT VIDEO ✦ </div><div>POSTER ✦ BANNER ✦ THUMBNAIL ✦ FEEDS ✦ INFOGRAFIS ✦ EDIT VIDEO ✦ POSTER ✦ BANNER ✦ THUMBNAIL ✦ FEEDS ✦ INFOGRAFIS ✦ EDIT VIDEO ✦ </div></div><section class="lorong" id="tentang"><div class="pin"><div class="teks"><img src="img/logo.png" alt="Logo Edisain"><h2>Tentang Edisain</h2><p>Edisain adalah studio kreatif untuk desain dan editing video. Kami bantu jualan dan kontenmu tampil lebih menarik, mulai dari obrolan santai, susun konsep, sampai file siap pakai.</p><div class="cip"><i>Poster</i><i>Banner</i><i>Thumbnail</i><i>Edit Video</i></div></div><div class="tirai biru" aria-hidden="true"><b>Ini yang<br>kami bisa.</b></div></div></section>
 <section class="lorong gelap" id="jasa"><div class="pin"><div class="dua"><div class="jasa teks"><h2>Yang kami kerjakan</h2><ul><li>Poster</li><li>Banner dan spanduk</li><li>Thumbnail</li><li>Feeds joki game</li><li>Infografis dan story</li><li>Editing video</li></ul></div><img class="pose" src="img/tablet.webp" alt="Karakter memegang tablet"></div><div class="tirai biru" aria-hidden="true"><b>Lihat<br>hasilnya.</b></div></div></section>
 <section class="lorong" id="karya"><div class="pin"><div class="teks"><h2>Karya kami</h2><p>Pilih folder, lalu geser dan ketuk karyanya.</p><div class="tab"><button class="folder on" data-t="desain"><i></i><i></i><b>Desain</b></button><button class="folder" data-t="video"><i></i><i></i><b>Video</b></button></div></div><div id="rel"></div><div class="navrel"><button class="panah" id="kiri" aria-label="Karya sebelumnya">‹</button><button class="panah" id="kanan" aria-label="Karya berikutnya">›</button></div><img class="pose" src="img/kamera.webp" alt="Karakter memegang kamera"><div class="tirai " aria-hidden="true"><b>Gampang<br>ordernya.</b></div></div></section>
 <section class="lorong gelap" id="order"><div class="pin"><div class="isi"><h2>Cara order</h2><ol id="cara"><li class="adegan"><div class="layar" aria-hidden="true"><span class="gel kiri a1">Kak, mau bikin poster promo</span><span class="gel kanan a2">Siap! Buat jualan apa?</span><span class="gel kiri a3">Kedai kopi ☕</span><span class="gel kanan a4 ketik"><i></i><i></i><i></i></span></div><h3>1. Chat dulu</h3><p>Ceritakan kebutuhanmu lewat WhatsApp.</p></li><li class="adegan"><div class="layar" aria-hidden="true"><div class="kertas a1"><u class="a2"></u><u class="a3 kotak"></u><u class="a4"></u><u class="a4 pendek"></u></div><em class="cap">DISETUJUI ✓</em></div><h3>2. Konsep</h3><p>Kami susun konsep, kamu setujui.</p></li><li class="adegan"><div class="layar" aria-hidden="true"><div class="kanvas"><u class="t1"></u><u class="t2"></u><u class="t3"></u><u class="t4"></u><span class="kursor">➤</span></div><div class="garis"><u></u><u></u><u></u><i></i></div></div><h3>3. Dikerjakan</h3><p>Desain atau video kami garap.</p></li><li class="adegan"><div class="layar" aria-hidden="true"><div class="berkas">🖼️<b>desain-final</b></div><span class="centang">✓</span><i class="konfeti" style="--x:-120px;--y:-90px"></i><i class="konfeti" style="--x:-70px;--y:-120px"></i><i class="konfeti" style="--x:10px;--y:-130px"></i><i class="konfeti" style="--x:80px;--y:-110px"></i><i class="konfeti" style="--x:125px;--y:-60px"></i><i class="konfeti" style="--x:-130px;--y:10px"></i><i class="konfeti" style="--x:130px;--y:30px"></i><i class="konfeti" style="--x:-90px;--y:90px"></i><i class="konfeti" style="--x:95px;--y:95px"></i><i class="konfeti" style="--x:0px;--y:120px"></i></div><h3>4. Cek dan kirim</h3><p>Kamu cek, revisi, lalu file dikirim.</p></li></ol><div class="jalur"><i></i></div></div><div class="tirai biru" aria-hidden="true"><b>Giliran<br>idemu.</b></div></div></section>
 <section id="kontak"><div class="sinar" aria-hidden="true"></div><div class="ajak"><small>Yuk, mulai dari chat</small><h2><span>Punya ide?</span><span>Kita wujudkan.</span></h2><p>Kirim satu chat, ceritakan yang kamu mau. Sisanya kita bahas bareng.</p><a class="btn wa besar">Chat WhatsApp sekarang →</a><a class="tautan" id="tt">Lihat TikTok @edisain1</a></div><img class="pose" src="img/sapa.webp" alt="Karakter menyapa" loading="lazy"></section>
+<section id="skill"><h2>Skill Claude</h2><p>Ketuk kotaknya untuk lihat detail.</p><div class="rak"></div></section>
 <footer>EDISAIN</footer><dialog><img alt="Karya diperbesar"><div class="putar" hidden><video playsinline preload="metadata"></video><div class="kendali"><button id="main">Jeda</button><input id="garis" type="range" min="0" max="1000" value="0" aria-label="Durasi video"><span id="waktu">0:00</span><button id="suara">Suara aktif</button></div></div><button class="tutup">Tutup</button></dialog>
+<dialog id="lembar" aria-labelledby="lj"><img id="lg" alt="" hidden><h3 id="lj"></h3><p id="ld"></p><ul id="lf"></ul><em>Contoh perintah: <span id="lp"></span></em><em id="ls"></em><p class="harga" id="lh"></p><a class="btn" id="lo" target="_blank" rel="noopener">Order lewat WhatsApp</a><form method="dialog"><button>Tutup</button></form></dialog>
 <script>
 // ===== ISI DI SINI =====
 const WA="6285785768042", PESAN="Halo Edisain, aku mau order desain / edit video. Bisa dibantu?", TIKTOK="https://www.tiktok.com/@edisain1";
@@ -199,7 +229,7 @@ function lengkung(){const m=innerWidth/2;$$('.kartu').forEach(k=>{const b=k.getB
 R.onscroll=()=>{lengkung();clearTimeout(diam);diam=setTimeout(rapikan,160)};
 $$('.folder').forEach(f=>f.onclick=()=>{$$('.folder').forEach(x=>x.classList.toggle('on',x==f));isi(f.dataset.t)});
 const io=new IntersectionObserver(e=>e.forEach(x=>x.target.classList.toggle('in',x.isIntersecting)),{threshold:.15});$$('.pose').forEach(p=>io.observe(p));
-function menu(){let c='beranda';$$('section').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight/2)c=s.id});$$('nav a').forEach(a=>{const on=a.hash=='#'+c;a.classList.toggle('on',on);if(on){$('#pil').style.left=a.offsetLeft+'px';$('#pil').style.width=a.offsetWidth+'px'}})}
+function menu(){let c='beranda';$$('section').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight/2)c=s.id});$$('nav a').forEach(a=>{const on=a.hash=='#'+c;a.classList.toggle('on',on);if(on){$('#pil').style.left=a.offsetLeft+'px';$('#pil').style.width=a.offsetWidth+'px';$('nav').scrollLeft=a.offsetLeft-($('nav').clientWidth-a.offsetWidth)/2}})}
 addEventListener('scroll',menu);addEventListener('resize',()=>{menu();if(R.children.length)ke(kini(),'instant');lengkung()});document.fonts.ready.then(menu);isi('desain');menu();
 const segar=t=>{if($('.folder.on').dataset.t==t)isi(t)};
 (async()=>{for(let n=1;n<=30;n++){const src=await new Promise(ok=>{const g=new Image();g.onload=()=>ok(g.src);g.onerror=()=>ok();g.src='karya/'+n+'.jpg'});if(!src)break;KARYA.desain.push(src)}segar('desain')})();
@@ -218,6 +248,18 @@ const maju=e=>Math.max(0,Math.min(1,-e.getBoundingClientRect().top/(e.offsetHeig
 let tunggu;function gulir(){tunggu=0;$$('.lorong').forEach(s=>s.querySelector('.pin').style.setProperty('--s',maju(s)));
 $('#kontak').style.setProperty('--m',Math.max(0,Math.min(1,1-$('#kontak').getBoundingClientRect().top/innerHeight)))}
 addEventListener('scroll',()=>tunggu||(tunggu=requestAnimationFrame(gulir)),{passive:true});addEventListener('resize',gulir);gulir();
+// ===== Skill Claude: ubah teks dan harga di sini =====
+const SKILL=[
+{n:'Motion Studio',g:'thumb-motion.jpg',s:'Naskah jadi video motion 9:16.',h:'Rp35.000',d:'Membuat video motion vertikal dengan efek suara sesuai nama brand dan warnamu.',f:['Dibuatkan naskah atau pakai naskahmu','Alur video disetujui dulu','Hasil MP4 plus paket upload'],p:'"Buatkan video motion tentang ..."',k:1},
+{n:'NaskahSakti',g:'thumb-naskah.jpg',s:'Ide konten, hook, dan caption.',h:'Rp20.000',d:'Asisten promo untuk menyusun konten video pendek.',f:['Hook dan naskah video','Konten seminggu dan caption','Evaluasi insight dari screenshot'],p:'"Buatkan hook video tentang ..."'},
+{n:'DesainSakti',g:'thumb-desain.jpg',s:'Dari chat pelanggan jadi desain.',h:'Rp30.000',d:'Asisten untuk mengerjakan pesanan desain langkah demi langkah.',f:['Brief dan elemen wajib','Konsep dan prompt gambar','Cek hasil, revisi, balasan WhatsApp'],p:'"Ada pesanan baru: ..."'},
+{n:'KodeSakti',g:'thumb-kode.jpg',s:'Teman ngoding dari HP.',h:'Rp15.000',d:'Asisten koding hemat token untuk web dan script sederhana.',f:['Rancang dan bangun','Cari penyebab bug','Rapikan tampilan web'],p:'"Buatkan web untuk ..."'}];
+SKILL.forEach(x=>{const b=document.createElement('button');b.className='skl';b.innerHTML=`<b>${x.n}</b><span>${x.s}</span><strong>${x.h}</strong><u>Lihat detail ›</u>`;
+const g=new Image();g.alt='Thumbnail '+x.n;g.onload=()=>{b.prepend(g);x.ada=1};g.src=x.g;
+b.onclick=()=>{$('#lg').hidden=!x.ada;if(x.ada)$('#lg').src=x.g;$('#lj').textContent=x.n;$('#ld').textContent=x.d;$('#lf').innerHTML=x.f.map(t=>`<li>${t}</li>`).join('');$('#lp').textContent=x.p;
+$('#ls').textContent='Perlu akun Claude dengan fitur Skills'+(x.k?' dan eksekusi kode':'')+' aktif.';$('#lh').textContent='Harga perkenalan '+x.h;
+$('#lo').href='https://wa.me/'+WA+'?text='+encodeURIComponent('Halo Edisain, saya mau beli skill ini: '+x.n+' ('+x.h+').');$('#lembar').showModal();$('#lembar').scrollTop=0};$('.rak').append(b)});
+$('#lembar').onclick=e=>{if(e.target.id=='lembar')e.target.close()};
 // Cara order jalan sendiri selama terlihat
 let langkah=0,jam;function tampil(i){langkah=i;$$('.adegan').forEach((e,n)=>{e.classList.toggle('on',n==i);e.classList.toggle('lewat',n<i)});$('.jalur i').style.transform=`scaleX(${(i+1)/4})`}
 function main(i){clearInterval(jam);tampil(i);jam=setInterval(()=>tampil((langkah+1)%4),3200)}
